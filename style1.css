@@ -1,0 +1,33 @@
+body{
+    background: rgba(248, 246, 246, 0.8)
+}
+h2{
+    font-family: monospace;
+    text-align: center;
+    text-decoration: dashed;
+    
+}
+fieldset{
+    margin-top: 20px;
+    border-radius: 10%;
+    border-style: double;
+    border-width: 3px;
+    border-color: blueviolet;
+}
+p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: blueviolet;
+}
+#d3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+    color: dodgerblue;
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
